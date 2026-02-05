@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Product Search App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Product Filters</h1>
+    <p class="choose">Choose a Filter: 
+      <select id="categorySelect">
+        <option value="All">All Products</option>
+      </select>
+    </p>
+
+    <div class="search-wrapper">
+      <input id="searchInput" type="search" placeholder="Search products (e.g., camera, car)" />
+      <button id="clearBtn" title="Clear">Clear</button>
+    </div>
+
+    <div id="products" class="grid"></div>
+
+    <p id="noResults" class="no-results" hidden>No products found.</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
